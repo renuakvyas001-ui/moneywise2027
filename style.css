@@ -1,0 +1,39 @@
+/* Paper-journal theme: cream, hot pink, sage green */
+:root{--bg:#ece4d3;--card:#f8f3e7;--ink:#1c1a17;--mut:#6a6254;--line:#d8ccb2;--pri:#ff4f9a;--pri2:#fbd3e1;--inc:#4f7a52;--exp:#e0387a;--gold:#d9a441;--tan:#d9cdb4;--r:6px 20px 20px 20px;--sh:0 2px 0 rgba(28,26,23,.12)}
+[data-theme=dark]{--bg:#1f1a16;--card:#2b241f;--ink:#f3ebdc;--mut:#b4a995;--line:#443a31;--pri:#ff5fa5;--pri2:#4a2636;--inc:#8fb98f;--exp:#ff6b9d;--tan:#4a3f35}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 'DM Sans','Noto Sans Devanagari',system-ui,sans-serif;transition:background .3s}
+h1,h2,h3{font-family:'Bowlby One','Noto Sans Devanagari',sans-serif;font-weight:400;margin:0 0 .5rem;letter-spacing:.01em}h1{font-size:2rem}h2{font-size:1rem}
+.mut,.tag,label,.tx .mut,small,nav a .t{font-family:'IBM Plex Mono','Noto Sans Devanagari',monospace}
+.shell{display:flex;min-height:100vh}nav{width:200px;padding:22px 12px;background:var(--card);border-right:2px solid var(--ink);position:sticky;top:0;height:100vh}
+.logo{font:400 1.7rem 'Bowlby One';font-style:italic;color:var(--pri);text-shadow:2px 2px 0 var(--inc);padding:0 10px 18px;transform:rotate(-3deg)}
+nav a{display:flex;gap:10px;align-items:center;padding:10px 12px;border-radius:12px;color:var(--ink);text-decoration:none;font-weight:700;transition:.2s}
+nav a .ic{font-size:1.2rem;width:1.4em;text-align:center}nav a:hover{background:var(--tan)}nav a.on{background:var(--pri);color:#fff;box-shadow:2px 2px 0 var(--ink)}
+main{flex:1;padding:24px;max-width:1100px;margin:auto;width:100%;background-image:radial-gradient(var(--line) 1px,transparent 1px);background-size:14px 14px}
+.grid{display:grid;gap:34px 18px}.g4{grid-template-columns:repeat(auto-fit,minmax(200px,1fr))}.g2{grid-template-columns:repeat(auto-fit,minmax(300px,1fr))}
+.card{position:relative;background:var(--card);border:2px solid var(--ink);border-radius:var(--r);padding:18px;box-shadow:4px 4px 0 var(--tan);margin-top:30px}
+.grid>.card:not(:has(>h2)){margin-top:0}
+.card>h2:first-child{position:absolute;top:-31px;left:16px;margin:0;background:var(--pri2);padding:5px 16px 4px;border:2px solid var(--ink);border-bottom:0;border-radius:14px 14px 0 0;font-size:.82rem}
+.big{font:400 1.75rem 'Bowlby One';text-shadow:2px 2px 0 var(--pri2)}.mut{color:var(--mut);font-size:.82rem}.inc{color:var(--inc)}.exp{color:var(--exp)}
+.row{display:flex;gap:10px;align-items:center;justify-content:space-between;flex-wrap:wrap}
+.tx{padding:10px 0;border-bottom:1.5px dashed var(--line)}.tx:last-child{border:0}.tag{font-size:.7rem;border:1.5px solid var(--ink);border-radius:20px;padding:0 9px;background:var(--card)}
+input,select,textarea,button{font:inherit;color:var(--ink);background:var(--card);border:2px solid var(--ink);border-radius:12px;padding:9px 12px}
+label{display:block;font-weight:500;font-size:.8rem;margin:10px 0 4px}.fr{display:grid;gap:10px;grid-template-columns:repeat(auto-fit,minmax(150px,1fr))}
+button{cursor:pointer;font-weight:700;box-shadow:2px 2px 0 var(--ink);transition:.15s}button:active{transform:translate(2px,2px);box-shadow:none}button.p{background:var(--pri);color:#fff}button:hover{transform:translateY(-1px)}button.d{color:var(--exp)}
+.seg{display:flex;gap:8px}.seg button{flex:1}.seg .on.i{background:var(--inc);color:#fff}.seg .on.e{background:var(--exp);color:#fff}
+.bar{height:12px;background:var(--tan);border:1.5px solid var(--ink);border-radius:9px;overflow:hidden}.bar i{display:block;height:100%;background:var(--pri);width:0;transition:width 1s cubic-bezier(.2,.8,.2,1)}.bar i.w{background:var(--gold)}.bar i.x{background:var(--exp);background-image:repeating-linear-gradient(45deg,transparent 0 6px,rgba(255,255,255,.35) 6px 12px)}
+.al{padding:10px 12px;border-radius:4px 14px 14px 14px;margin:8px 0;background:#dfe9d9;color:#1f3a22;border:1.5px solid var(--ink)}.al.warn{background:#fbe6b5;color:#4a3300}.al.bad{background:var(--pri2);color:#6b1236}
+[data-theme=dark] .al{color:#1c1a17}
+.chart{display:flex;align-items:flex-end;gap:12px;height:150px;padding-top:10px}.chart div{flex:1;display:flex;gap:3px;align-items:flex-end;height:100%;position:relative}
+.chart i{flex:1;border:1.5px solid var(--ink);border-radius:6px 6px 0 0;transform-origin:bottom;animation:g .9s cubic-bezier(.2,.8,.2,1) both}.chart small{position:absolute;bottom:-20px;left:0;right:0;text-align:center;color:var(--mut);font-size:.7rem}
+@keyframes g{from{transform:scaleY(0)}}
+.donut{width:130px;height:130px;border-radius:50%;border:2px solid var(--ink);animation:s .9s both}@keyframes s{from{transform:rotate(-90deg) scale(.6);opacity:0}}
+.ring{transform:rotate(-90deg)}.ring circle{transition:stroke-dashoffset 1.2s cubic-bezier(.2,.8,.2,1)}
+.hero{position:relative;margin-bottom:10px}.hero .lg{font:400 clamp(2.6rem,9vw,4rem) 'Bowlby One';font-style:italic;color:var(--pri);text-shadow:3px 3px 0 var(--inc);line-height:1;transform:rotate(-2deg);display:inline-block}
+.hero .sub{font:500 .8rem 'IBM Plex Mono',monospace;color:var(--inc);letter-spacing:.12em}.hero .hand{font:700 1.4rem/1.1 'Caveat',cursive;margin:12px 0;transform:rotate(-3deg);max-width:220px;text-decoration:underline wavy var(--pri)}
+.hero svg.mt{display:block;width:100%;max-height:150px;margin-top:-30px}.hero svg.st{position:absolute;right:0;top:0;width:96px;height:96px;animation:spin 40s linear infinite}@keyframes spin{to{transform:rotate(360deg)}}
+#toast{position:fixed;bottom:90px;left:50%;transform:translate(-50%,30px);background:var(--ink);color:var(--bg);padding:10px 18px;border-radius:14px;opacity:0;transition:.3s;pointer-events:none;z-index:9}#toast.show{opacity:1;transform:translate(-50%,0)}
+.err{color:var(--exp);font-size:.85rem;min-height:1.2em}
+@media(max-width:760px){nav{position:fixed;bottom:0;left:0;right:0;top:auto;width:auto;height:auto;display:flex;justify-content:space-around;padding:6px 4px calc(6px + env(safe-area-inset-bottom,0px));z-index:5;border-top:2px solid var(--ink);border-right:0}.logo{display:none}nav a{flex-direction:column;gap:0;padding:5px 8px;font-size:.68rem;border-radius:14px}nav a .ic{font-size:1.3rem}main{padding:16px 14px 100px}.shell{display:block}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+                                                     
